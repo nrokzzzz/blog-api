@@ -1,0 +1,7 @@
+Flask==3.0.0
+Flask-SQLAlchemy==3.1.1
+Flask-Marshmallow==1.1.0
+marshmallow-sqlalchemy==0.29.0
+SQLAlchemy==2.0.25
+marshmallow==3.20.2
+werkzeug==3.0.1
